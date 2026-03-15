@@ -1,0 +1,72 @@
+body{
+font-family:Arial;
+margin:0;
+padding:0;
+background:linear-gradient(120deg,#89f7fe,#66a6ff);
+text-align:center;
+}
+h1{
+padding:20px;
+color:blue;
+}
+.product-container{
+display:grid;
+grid-template-columns:repeat(6,1fr);
+gap:20px;
+padding:20px;
+justify-items:center;
+}
+.card{
+background:white;
+border-radius:10px;
+padding:15px;
+width:180px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+transition:transform 0.2s;
+}
+.card:hover{
+transform:scale(1.05);
+}
+.card img{
+width:100%;
+height:120px;
+object-fit:cover;
+border-radius:8px;
+}
+button{
+background:orange;
+border:none;
+padding:8px 12px;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+button:hover{
+background:brown;
+}
+table{
+width:80%;
+margin:auto;
+background:white;
+border-collapse:collapse;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+th,td{
+padding:10px;
+border-bottom:1px solid #ddd;
+}
+th{
+background:lightgreen;
+color:white;
+}
+.removeBtn{
+background:orange;
+}
+
+.removeBtn:hover{
+background:green;
+}
+
+.removed{
+background:pink !important;
+}
